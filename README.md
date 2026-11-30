@@ -1,4 +1,4 @@
-# Nexus Toolbox
+# Veyrix
 
 Nexus Toolbox is an app that puts many useful tools in one place. It helps you automate tasks, customize your computer, and use helpful gaming tools.
 
@@ -10,4 +10,4 @@ Nexus Toolbox is an app that puts many useful tools in one place. It helps you a
 - **Gaming Tools:** Access tools and settings for games.
 - **Customization:** Change the app's look, shortcuts, and settings.
 
-Nexus Toolbox makes it easy to access many tools from one app.
+Veyrix makes it easy to access many tools from one app.
