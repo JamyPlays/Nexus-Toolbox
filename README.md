@@ -11,3 +11,10 @@ Veyrix is an app that puts many useful tools in one place. It helps you automate
 - **Customization:** Change the app's look, shortcuts, and settings.
 
 Veyrix makes it easy to access many tools from one app.
+
+# How to Pronounce "Veyrix"
+
+**Pronunciation:** VAY-RIX
+
+- **VAY** – Rhymes with "way," but begins with a **V** instead of a **W**.
+- **RIX** – Pronounced like the ending of "matrix," with the "mat" removed.
