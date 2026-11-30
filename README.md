@@ -1,6 +1,6 @@
 # Veyrix
 
-Nexus Toolbox is an app that puts many useful tools in one place. It helps you automate tasks, customize your computer, and use helpful gaming tools.
+Veyrix is an app that puts many useful tools in one place. It helps you automate tasks, customize your computer, and use helpful gaming tools.
 
 **Features:**
 - **Macros:** Record and replay mouse and keyboard actions.
